@@ -1,0 +1,17 @@
+== T4 anuria>=6h %, day1 anuric hours %
+as built                                    44.0  26.9
+cap 20                                      11.0  10.7
+insensible 0                                37.5  22.3
+cap20+ins0                                   6.5   7.8
+E all like run2-ish (V2 share .7, half~0)   35.0  21.2
+burnsim k0/theta, cap10 / cap20: 11.0 1.5
+== validation n=100, comparator variants
+A2 schedule-step                       TTR  18.9 vol24 3.36 olig 23.3 over 15.7
+A2 pure titration (burnsim reading)    TTR  35.6 vol24 3.41 olig 15.5 over 15.3
+A2 pure + burnsim floor                TTR  36.3 vol24 3.55 olig 12.2 over 18.4
+pure +-10%                             TTR  44.2 vol24 3.76 olig 9.2 over 17.6
+A3 schedule-step                       TTR  26.0 vol24 3.17 olig 21.6 over 13.9
+A3 pure                                TTR  30.9 vol24 3.28 olig 17.4 over 15.8
+A4 81.85416666666667
+== noise-free A2: 31.9375
+== starved: V1<0 in 100/100, V2<0 in 86/100

@@ -1,0 +1,63 @@
+{
+  "created": "2026-11-23T18:12:24",
+  "lock": {
+    "locked": "2026-11-23T18:12:10",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "sha256": {
+      "seed0/final.zip": "788a35282ce33959478da67cd35243d0a78dd02dd46c74d78741953c58e68c25",
+      "seed1/final.zip": "faf64fe279dfbc78687d426328a09d1d63bc81aac774c102da7e6f2642f2999b",
+      "seed2/final.zip": "6189b16f80092c9355a21bb804928565acfae2579508212931db49015f989af2",
+      "seed3/final.zip": "cd13119df077140219a5cb336946843e8112c6caa3543008146088f4e12f3d0b",
+      "seed4/final.zip": "81ee6ac20843375641f2dce9f05a7c9c3f4ab5defc8c2d2e56bcd504e9f28a94"
+    },
+    "train_created": "2026-11-23T18:11:57",
+    "steps_per_seed": 1000000,
+    "rl": {
+      "action_pcts": [
+        -0.2,
+        -0.1,
+        0.0,
+        0.1,
+        0.2
+      ],
+      "noop_action": 2,
+      "r_in_band": 1.0,
+      "r_oliguria": -1.0,
+      "r_over": -0.5,
+      "vol_lambda": 0.1,
+      "vol_scale": 10.0,
+      "r_change": -0.1,
+      "train_starts": [
+        "parkland"
+      ],
+      "obs_uo_scale": 4.0,
+      "obs_rate_scale": 10.0,
+      "obs_cumvol_scale": 12.0,
+      "total_timesteps": 1000000,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "hypotheses": {
+    "ttr_diff": 46.94083333333333,
+    "ttr_ci_lo": 45.7974375,
+    "ttr_ci_hi": 48.01922916666666,
+    "vol24_diff": -0.21091033206356016,
+    "vol24_ci_lo": -0.2240629369058061,
+    "vol24_ci_hi": -0.19790022458396953,
+    "H1_met": true,
+    "H2_met": true,
+    "both_met": true
+  }
+}

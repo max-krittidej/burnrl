@@ -1,0 +1,10 @@
+{
+ "frozen": "2026-11-24T17:51:43",
+ "rule": "P = UO + 3*(UO-UO_prev); P<0.5 +10%; P>1.0 -20%; else hold",
+ "level_tuned_step": 0.12,
+ "volume_formula_mL_per_kg_24h": "60 + 1.7*TBSA (PPO from Parkland start, derivation cohort fit 61.4 + 1.67*TBSA)",
+ "derivation_key": 6,
+ "heldout_key": 7,
+ "n": 500,
+ "sha256_rule_arm": "2e4498413ac036e9421718179cefdae07f0f32025a6576f4880739684abec1ac"
+}

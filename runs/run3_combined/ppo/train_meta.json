@@ -1,0 +1,94 @@
+{
+  "created": "2026-11-23T18:11:57",
+  "steps_per_seed": 1000000,
+  "runs": [
+    {
+      "seed": 0,
+      "steps": 1000000,
+      "seconds": 880.7
+    },
+    {
+      "seed": 1,
+      "steps": 1000000,
+      "seconds": 877.0
+    },
+    {
+      "seed": 2,
+      "steps": 1000000,
+      "seconds": 874.1
+    },
+    {
+      "seed": 3,
+      "steps": 1000000,
+      "seconds": 916.3
+    },
+    {
+      "seed": 4,
+      "steps": 1000000,
+      "seconds": 874.0
+    }
+  ],
+  "wall_seconds": 918.4,
+  "rl": {
+    "action_pcts": [
+      -0.2,
+      -0.1,
+      0.0,
+      0.1,
+      0.2
+    ],
+    "noop_action": 2,
+    "r_in_band": 1.0,
+    "r_oliguria": -1.0,
+    "r_over": -0.5,
+    "vol_lambda": 0.1,
+    "vol_scale": 10.0,
+    "r_change": -0.1,
+    "train_starts": [
+      "parkland"
+    ],
+    "obs_uo_scale": 4.0,
+    "obs_rate_scale": 10.0,
+    "obs_cumvol_scale": 12.0,
+    "total_timesteps": 1000000,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "calibrated": {
+    "p_male": 0.65,
+    "age_mean": 38.843,
+    "age_sd": 13.0,
+    "age_lo": 18.0,
+    "age_hi": 69.0,
+    "weight_male": [
+      63.7,
+      12.3
+    ],
+    "weight_female": [
+      56.2,
+      10.6
+    ],
+    "weight_lo": 40.0,
+    "weight_hi": 110.0,
+    "height_male_cm": 170.0,
+    "height_female_cm": 158.0,
+    "tbsa_lo": 20.0,
+    "tbsa_hi": 70.0,
+    "p_inhalation": 0.15,
+    "k0_median": 0.2847,
+    "k0_logsd": 0.25,
+    "z_k0_clip": 2.0,
+    "theta": 0.9375,
+    "tau_lo": 6.0,
+    "tau_hi": 12.0,
+    "k_renal_mean": 1.0,
+    "k_renal_sd": 0.1,
+    "k_renal_lo": 0.7,
+    "k_renal_hi": 1.3
+  }
+}

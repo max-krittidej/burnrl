@@ -1,0 +1,8 @@
+T1 UO >=10% below within 1-3 h of a 50% cut at 12 h: 100.0% (need >=95%)
+T2 A1: patients with a 6-h UO plateau while rate changes >=30%: 22/200
+T2 A2: patients with a 6-h UO plateau while rate changes >=30%: 0/200
+T2 A3: patients with a 6-h UO plateau while rate changes >=30%: 0/200
+T3 2x Parkland: 100.0% reach UO > 2 (max 5.43); NB rate cap 10.0 limits the 'double'
+T4 Parkland open-loop, anuria (<0.1) >=6 consecutive h: 44.0% (need <5%)
+T5 mass balance worst |err|/input: 3.31e-13%
+   day-2 A1 (1.5 mL/kg/h): median UO 0.45; V1 falls on day 2 in 97% (T6)
